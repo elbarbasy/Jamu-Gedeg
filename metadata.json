@@ -1,0 +1,6 @@
+{
+  "name": "Jamu Gedeg Modern",
+  "description": "A self-service modern jamu application for ordering customized herbal elixirs, featuring quiz recommendations, cashier panels, and owner analytics dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
